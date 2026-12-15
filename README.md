@@ -1,16 +1,77 @@
-# React + Vite
+# SAHIL TIWARI (lamesahil) — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal engineering portfolio built with a **Dark Architectural Blueprint / Terminal-Brutalist** design system (`#0B0B0D` Obsidian, `#141418` elevated surfaces, `#27272E` hairlines, `#D4FF00` Acid Lime, `#FF5E1A` Signal Orange) and refined using the 9-pass [`unslop`](https://github.com/heydamir/unslop) UI methodology.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
 
-## React Compiler
+- **Terminal Boot Preloader & Live IST Status Bar:** Monospace `000` → `100%` boot curtain with `[ ENTER SYSTEM ]` trigger, paired with a sticky top bar running a live Mumbai (`Asia/Kolkata`) IST clock, time-aware status pill, and one-click email copy (`iamsahilt20@gmail.com`).
+- **Architectural Dossier Hero:** Asymmetric two-column editorial split featuring framed portrait photography (`/chinu.jpeg`) with corner crosshair ticks, kinetic marquee CTAs, recruiter quick-action controls, and direct PDF resume download (`/Sahil_Tiwari_Resume.pdf`).
+- **Interactive System Architecture Drawers & SVG Diagrams:** Filterable project showcase (`GitSuture`, `REVERSE.ENG`, `GuardPost`, `OnTheSpot`, `Valid8.ai`, `LoomVerify`, `Aethra`, `Nexus & CineMetrics`) with custom inline SVG data-flow diagrams (`viewBox="0 0 400 160"`) and keyboard-accessible slide-over engineering case study drawers.
+- **Engineering Telemetry & Timeline:** 3-semester academic record (`9.11 / 10` CGPA average @ TCET Mumbai; 93rd percentile MHT-CET), hackathon milestones (`#6 Top 10` with `98/100` at ORCHESTRATE, Phase 2 shortlist at All India Hackathon 2026), core operating principles, bento stack matrix, and ACM TCET (`Zephyr 2026`) leadership timeline.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| Layer | Technologies |
+| --- | --- |
+| **Framework & Build** | React `19.3`, Vite `8.4`, `@vitejs/plugin-react` |
+| **Styling & Typography** | Tailwind CSS `v4` (`@tailwindcss/vite`), `Syne`, `Space Grotesk`, `Plus Jakarta Sans`, `JetBrains Mono` |
+| **Motion & Icons** | Framer Motion `15.0` (`MotionConfig reducedMotion="user"`), Lucide Icons (`lucide-react`) |
+| **Linting** | `oxlint` |
+
+---
+
+## Project Structure
+
+```text
+├── public/
+│   ├── chinu.jpeg                 # Hero Architectural Dossier portrait
+│   └── Sahil_Tiwari_Resume.pdf    # Direct download resume PDF
+├── src/
+│   ├── components/
+│   │   ├── Preloader.jsx          # 000 -> 100% terminal boot curtain
+│   │   ├── Navbar.jsx             # Sticky bar + live IST clock + Copy Email
+│   │   ├── Hero.jsx               # Editorial split + Dossier card + Quick-Actions
+│   │   ├── About.jsx              # Plot twist + Telemetry node graph + Operating principles
+│   │   ├── Projects.jsx           # Filterable showcase + Compact builds row
+│   │   ├── ProjectDiagram.jsx     # Inline SVG architecture flow diagrams
+│   │   ├── ProjectDrawer.jsx      # Slide-over case study architecture drawer
+│   │   ├── Skills.jsx             # 4-category interactive bento matrix
+│   │   ├── Timeline.jsx           # Step 01 -> Extra Step -> Future Step roadmap
+│   │   ├── Footer.jsx             # Terminal handshake + Recruiter quick-actions
+│   │   └── KineticMarqueeButton.jsx
+│   └── data/
+│       └── portfolioData.js       # Profile, projects, case studies, skills, timeline
+├── index.html                     # SEO, Open Graph metadata & inline ST SVG favicon
+└── vite.config.js
+```
+
+---
+
+## Local Setup & Deployment
+
+```bash
+git clone https://github.com/lamesahil/portfolio.git
+cd portfolio
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+> **Asset Customization:** Replace `public/Sahil_Tiwari_Resume.pdf` or `public/chinu.jpeg` in-place (keeping the filenames) to update the downloadable resume or Hero dossier portrait without modifying component imports.
+
+---
+
+## Connect
+
+- **GitHub:** https://github.com/lamesahil
+- **Technical Blog:** https://sahillog.me
+- **Email:** `iamsahilt20@gmail.com`
