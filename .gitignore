@@ -26,3 +26,5 @@ temp-unslop/
 *.njsproj
 *.sln
 *.sw?
+
+.vercel
