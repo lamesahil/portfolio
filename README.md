@@ -1,5 +1,7 @@
 # SAHIL TIWARI (lamesahil) — Developer Portfolio
 
+**Live Production:** https://lamesahil.vercel.app/
+
 Personal engineering portfolio built with a **Dark Architectural Blueprint / Terminal-Brutalist** design system (`#0B0B0D` Obsidian, `#141418` elevated surfaces, `#27272E` hairlines, `#D4FF00` Acid Lime, `#FF5E1A` Signal Orange) and refined using the 9-pass [`unslop`](https://github.com/heydamir/unslop) UI methodology.
 
 ---
@@ -72,6 +74,7 @@ npm run build
 
 ## Connect
 
+- **Live Site:** https://lamesahil.vercel.app/
 - **GitHub:** https://github.com/lamesahil
 - **Technical Blog:** https://sahillog.me
 - **Email:** `iamsahilt20@gmail.com`
