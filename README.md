@@ -10,8 +10,8 @@ Personal engineering portfolio built with a **Dark Architectural Blueprint / Ter
 
 - **Terminal Boot Preloader & Live IST Status Bar:** Monospace `000` → `100%` boot curtain with `[ ENTER SYSTEM ]` trigger, paired with a sticky top bar running a live Mumbai (`Asia/Kolkata`) IST clock, time-aware status pill, and one-click email copy (`iamsahilt20@gmail.com`).
 - **Architectural Dossier Hero:** Asymmetric two-column editorial split featuring framed portrait photography (`/chinu.jpeg`) with corner crosshair ticks, kinetic marquee CTAs, recruiter quick-action controls, and direct PDF resume download (`/Sahil_Tiwari_Resume.pdf`).
-- **Interactive System Architecture Drawers & SVG Diagrams:** Filterable project showcase (`GitSuture`, `REVERSE.ENG`, `GuardPost`, `OnTheSpot`, `Valid8.ai`, `LoomVerify`, `Aethra`, `Nexus & CineMetrics`) with custom inline SVG data-flow diagrams (`viewBox="0 0 400 160"`) and keyboard-accessible slide-over engineering case study drawers.
-- **Engineering Telemetry & Timeline:** 3-semester academic record (`9.11 / 10` CGPA average @ TCET Mumbai; 93rd percentile MHT-CET), hackathon milestones (`#6 Top 10` with `98/100` at ORCHESTRATE, Phase 2 shortlist at All India Hackathon 2026), core operating principles, bento stack matrix, and ACM TCET (`Zephyr 2026`) leadership timeline.
+- **Interactive System Architecture Drawers & SVG Diagrams:** Filterable two-tier showcase featuring live deployments (`Incident Pulse`, `GuardPost`, `Nexus 3D`, `CineMetrics`) and repo-only AI builds (`GitSuture`, `REVERSE.ENG`) with custom inline SVG data-flow diagrams (`viewBox="0 0 400 160"`) and keyboard-accessible slide-over engineering case study drawers.
+- **Engineering Telemetry & Timeline:** 3-semester academic record (`9.11 / 10` CGPA average @ TCET Mumbai; 93rd percentile MHT-CET), hackathon milestones (`#6 Top 10` with `98/100` at ORCHESTRATE, CodeStorm Hackathon at IGDTUW), core operating principles, bento stack matrix, and ACM TCET (`Zephyr 2026`) leadership timeline.
 
 ---
 

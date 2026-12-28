@@ -28,19 +28,18 @@ export const HERO_HEADLINES = [
 export const STATS = [
   { value: '9.11 / 10', label: 'ALL 3 SEM AVG CGPA (B.E. IT @ TCET)' },
   { value: '#6 TOP 10', label: 'ORCHESTRATE AI CHALLENGE (98/100)' },
-  { value: '7+ LIVE', label: 'SHIPPED FULL-STACK & AI PRODUCTS' },
+  { value: '4 LIVE', label: 'PRODUCTION APPS (+2 AI REPOS)' },
 ];
 
 export const PROJECT_CATEGORIES = [
   'ALL',
   'AGENTIC AI',
   'FULL-STACK & SECURITY',
-  'SYSTEMS & GEO',
 ];
 
 /**
  * TIER 1: LIVE DEPLOYED PROJECTS (Main Featured Stack)
- * Every project here has a verified live deployed URL returning HTTP 200/303.
+ * Every project here has a verified live deployed URL returning HTTP 200.
  */
 export const FEATURED_PROJECTS = [
   {
@@ -49,7 +48,7 @@ export const FEATURED_PROJECTS = [
     superLabel: '01 // CODESTORM HACKATHON (IGDTUW)',
     title: 'Incident Pulse',
     meta: 'SERVERPOD • WEBSOCKETS • CLOUD',
-    categories: ['FULL-STACK & SECURITY', 'SYSTEMS & GEO'],
+    categories: ['FULL-STACK & SECURITY'],
     badge: 'SOLO BUILD • 2026',
     pitch:
       'Real-time incident & service status command center with live WebSocket streaming and one-click automated post-mortem reports.',
@@ -222,77 +221,6 @@ export const FEATURED_PROJECTS = [
         'Normalized TMDB genre IDs at write time in Express so analytics aggregations compute directly from stored MongoDB records without extra third-party round trips.',
     },
   },
-  {
-    id: 'pulsebridge',
-    index: '05',
-    superLabel: '05 // ML HEALTHCARE PREDICTOR',
-    title: 'PulseBridge',
-    meta: 'PYTHON • SCIKIT-LEARN • STREAMLIT',
-    categories: ['AGENTIC AI', 'SYSTEMS & GEO'],
-    badge: 'LIVE ML APP • 2026',
-    pitch:
-      'Clinical ML diagnostic assistant predicting benign vs. malignant tumors from top 10 standardized biopsy features.',
-    details:
-      'Interactive Streamlit healthcare web app trained with Logistic Regression and StandardScaler preprocessing on clinical biopsy data, featuring automated missing-value imputation and Plotly visualizations.',
-    highlights: [
-      'Logistic Regression classifier trained on the 10 most predictive clinical biopsy features',
-      'Automated mean imputation and StandardScaler normalization pipeline for reliable inference',
-      'Interactive Matplotlib, Seaborn, and Plotly visual breakdowns for clinician-readable risk signals',
-      'Deployed live on Streamlit Cloud with zero-setup patient parameter sliders',
-    ],
-    stack: ['Python', 'Scikit-learn', 'Streamlit', 'Pandas', 'NumPy', 'Plotly'],
-    liveUrl: 'https://pulsebridge.streamlit.app/',
-    repoUrl: 'https://github.com/lamesahil/PulseBridge',
-    diagramType: 'pulsebridge',
-    caseStudy: {
-      metrics: ['10 Biopsy Features', 'StandardScaler + LogReg', 'Live Streamlit Cloud'],
-      problem:
-        'Raw biopsy tables are hard to interpret quickly without standardized preprocessing and visual confidence feedback.',
-      pipeline: [
-        '10-Feature Clinical Input',
-        'Mean Imputation + StandardScaler',
-        'Scikit-learn Logistic Regression',
-        'Benign/Malignant Risk + Plotly Charts',
-      ],
-      decisions:
-        'Selected the top 10 significant clinical features with interpretable Logistic Regression rather than an opaque black-box model so feature weights remain auditable.',
-    },
-  },
-  {
-    id: 'loomverify',
-    index: '06',
-    superLabel: '06 // DIGITAL VERIFICATION PLATFORM',
-    title: 'LoomVerify',
-    meta: 'FULL-STACK • TRUST • VERCEL',
-    categories: ['FULL-STACK & SECURITY'],
-    badge: 'LIVE DEPLOY • 2026',
-    pitch:
-      'Digital verification web platform engineered for fast trust checks, structured validation, and clean audit trails.',
-    details:
-      'Deployed full-stack verification interface built to streamline authenticity checks and present clear verification statuses without UI friction.',
-    highlights: [
-      'Fast client-facing verification workflow with deterministic pass/fail status readouts',
-      'Structured audit-trail presentation designed for quick reviewer inspection',
-      'Responsive dark-first interface deployed live on Vercel edge network',
-      'Zero-friction verification lookup without heavy onboarding barriers',
-    ],
-    stack: ['React', 'Tailwind CSS', 'JavaScript', 'Vercel'],
-    liveUrl: 'https://loom-verify.vercel.app',
-    repoUrl: null,
-    diagramType: 'loomverify',
-    caseStudy: {
-      metrics: ['Live on Vercel', 'Audit Trail UI', 'HTTP 200 Verified'],
-      problem:
-        'Ad-hoc digital verification checks lack a unified, readable surface for reviewing provenance and validation state.',
-      pipeline: [
-        'Verification Payload Input',
-        'Structured Validation Rules',
-        'Audit Trail Status Renderer',
-      ],
-      decisions:
-        'Prioritized immediate scannability and deterministic verification states so reviewers can validate artifacts in seconds.',
-    },
-  },
 ];
 
 /**
@@ -331,39 +259,9 @@ export const REPO_ONLY_PROJECTS = [
     },
   },
   {
-    id: 'onthespot',
-    index: '02',
-    superLabel: 'REPO 02 // HYPERLOCAL DISPATCH',
-    title: 'OnTheSpot',
-    category: 'SYSTEMS & GEO',
-    categories: ['SYSTEMS & GEO'],
-    meta: 'Vanilla JS • Overpass API • Browser APIs',
-    badge: 'OFFLINE-RESILIENT',
-    pitch: 'Offline-resilient hyperlocal emergency response web app',
-    description:
-      'Framework-less Vanilla JS emergency dispatch querying live OpenStreetMap Overpass data within 5 km, backed by 2-hour IndexedDB TTL caching, Web Speech SOS, Battery Survival Mode, and UPI rate cards.',
-    stack: ['Vanilla JS', 'Leaflet.js', 'Overpass API', 'IndexedDB', 'Web Speech API'],
-    repoUrl: 'https://github.com/lamesahil/onthespot-',
-    diagramType: 'onthespot',
-    caseStudy: {
-      metrics: ['Zero-Framework JS', '2h IndexedDB TTL', 'Battery Survival Mode'],
-      problem:
-        'Emergency roadside and medical lookups fail under weak mobile networks and critical battery drain.',
-      pipeline: [
-        'Geolocation + Web Speech API (Voice SOS)',
-        'Throttled OpenStreetMap Overpass API Query',
-        'IndexedDB 2-Hour Offline TTL Cache',
-        'Battery Status API (OLED Survival Mode < 20%)',
-        'Leaflet.js Map + UPI Rate Cards',
-      ],
-      decisions:
-        'Built in dependency-light Vanilla JS with graceful progressive enhancement so hardware API gaps never block core responder discovery.',
-    },
-  },
-  {
     id: 'reverse-eng',
-    index: '03',
-    superLabel: 'REPO 03 // AGENTIC CODEBASE RAG',
+    index: '02',
+    superLabel: 'REPO 02 // AGENTIC CODEBASE RAG',
     title: 'REVERSE.ENG',
     category: 'AGENTIC AI',
     categories: ['AGENTIC AI', 'FULL-STACK & SECURITY'],
@@ -389,65 +287,6 @@ export const REPO_ONLY_PROJECTS = [
       ],
       decisions:
         'Combined file-level semantic chunking with pgvector cosine retrieval and strict Clerk session isolation so architectural answers cite concrete source modules.',
-    },
-  },
-  {
-    id: 'valid8',
-    index: '04',
-    superLabel: 'REPO 04 // ALL INDIA HACKATHON 2026',
-    title: 'Valid8.ai',
-    category: 'AGENTIC AI',
-    categories: ['AGENTIC AI'],
-    meta: 'AI Product • National Hackathon',
-    badge: 'AIH 2026 PHASE 2',
-    pitch: 'AI-powered startup validation and market stress-testing platform',
-    description:
-      'Shortlisted for Phase 2 at All India Hackathon 2026. Decomposes startup theses into multi-angle moat, competitor, and unit-economics stress tests.',
-    stack: ['Gemini API', 'React', 'Critic Agents', 'Scorecard'],
-    repoUrl: 'https://github.com/lamesahil',
-    repoLabel: 'GITHUB PROFILE',
-    diagramType: 'valid8',
-    caseStudy: {
-      metrics: ['All India Hackathon 2026', 'Phase 2 Shortlist', 'Multi-Angle Scoring'],
-      problem:
-        'Early-stage founders rely on biased feedback instead of structured stress-testing against competitors and unit-economics risk.',
-      pipeline: [
-        'Startup Thesis Input',
-        'Multi-Angle Market & Competitor Stress-Test',
-        'Structured Viability Scorecard',
-      ],
-      decisions:
-        'Decomposed validation into isolated critic passes (moat, competition, unit economics) rather than a single optimistic LLM summary.',
-    },
-  },
-  {
-    id: 'aethra',
-    index: '05',
-    superLabel: 'REPO 05 // HACKNEXT ML HEALTHCARE',
-    title: 'Aethra',
-    category: 'AGENTIC AI',
-    categories: ['AGENTIC AI'],
-    meta: 'Python • Vocal Biomarkers • ML',
-    badge: 'HACKNEXT BUILD',
-    pitch: 'Machine-learning vocal biomarker disease prediction web app',
-    description:
-      'Early non-invasive screening prototype built at HackNext using acoustic feature extraction and ML classification on vocal biomarkers.',
-    stack: ['Python', 'ML Classification', 'Acoustic Features', 'Web UI'],
-    repoUrl: 'https://github.com/lamesahil',
-    repoLabel: 'GITHUB PROFILE',
-    diagramType: 'pulsebridge',
-    caseStudy: {
-      metrics: ['HackNext Build', 'Vocal Biomarkers', 'Non-Invasive ML'],
-      problem:
-        'Early vocal-biomarker disease screening tools are rarely accessible in a simple browser interface.',
-      pipeline: [
-        'Audio Sample Input',
-        'Acoustic Biomarker Feature Extraction',
-        'Trained ML Risk Classifier',
-        'Screening Summary Output',
-      ],
-      decisions:
-        'Focused on compact acoustic feature vectors to keep inference fast and lightweight during live hackathon evaluation.',
     },
   },
 ];
@@ -530,10 +369,10 @@ export const TIMELINE_STEPS = [
     type: 'standard',
     step: 'STEP 02',
     period: 'JAN – JUL 2026',
-    title: 'FIRST PRODUCTS & ML',
+    title: 'FIRST PRODUCTS & FULL-STACK',
     description:
-      'Built Python/SQLite desktop apps, ML healthcare predictors (Aethra, PulseBridge), and started technical writing on sahillog.me.',
-    highlights: ['Python / SQLite Apps', 'Aethra & PulseBridge', 'sahillog.me'],
+      'Built Python/SQLite desktop apps, full-stack MERN analytics platforms (Nexus 3D, CineMetrics), and started technical writing on sahillog.me.',
+    highlights: ['Python / SQLite Apps', 'Nexus 3D & CineMetrics', 'sahillog.me'],
   },
   {
     id: 'step-03',
@@ -542,8 +381,8 @@ export const TIMELINE_STEPS = [
     period: 'AUG – OCT 2026',
     title: 'AGENTIC AI & LEADERSHIP',
     description:
-      'Shortlisted in All India Hackathon 2026 (Valid8.ai), placed #6 (98/100) at ORCHESTRATE with GitSuture, shipped REVERSE.ENG & GuardPost, and served on the Event Operations & Creative Team for ACM TCET (Zephyr 2026) leading tournament operations and creative strategy.',
-    highlights: ['#6 ORCHESTRATE (98/100)', 'AIH 2026 Phase 2', 'ACM TCET Zephyr 2026'],
+      'Placed #6 (98/100) at ORCHESTRATE with GitSuture, shipped Incident Pulse, REVERSE.ENG & GuardPost, and served on the Event Operations & Creative Team for ACM TCET (Zephyr 2026) leading tournament operations and creative strategy.',
+    highlights: ['#6 ORCHESTRATE (98/100)', 'CodeStorm (IGDTUW)', 'ACM TCET Zephyr 2026'],
   },
   {
     id: 'extra-step',
