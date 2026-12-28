@@ -98,6 +98,96 @@ export default function ProjectDiagram({ type }) {
     );
   }
 
+  if (type === 'incident-pulse') {
+    return (
+      <svg
+        viewBox="0 0 400 160"
+        className="h-full w-full"
+        role="img"
+        aria-label="Incident Pulse pipeline: FLUTTER WEB CLIENT to PULSE STREAM WS to SERVERPOD 4.2.0 plus RELIC to POSTGRESQL CLOUD to POST-MORTEM .MD"
+      >
+        {gridPattern('grid-ip')}
+        <rect width="400" height="160" fill="#0B0B0D" />
+        <rect width="400" height="160" fill="url(#grid-ip)" />
+
+        {/* Node 1: FLUTTER WEB CLIENT */}
+        <rect x="14" y="20" width="104" height="48" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="66" y="37" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          DART 3.14.4
+        </text>
+        <text x="66" y="51" fill="#F4F4F0" fontSize="7.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          FLUTTER WEB
+        </text>
+        <text x="66" y="61" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          CLIENT
+        </text>
+
+        <line x1="118" y1="44" x2="138" y2="44" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="136,41 142,44 136,47" fill="#D4FF00" />
+
+        {/* Node 2: [PULSE STREAM (WS)] */}
+        <rect x="142" y="20" width="114" height="48" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <circle cx="152" cy="31" r="2.5" fill="#FF5E1A" />
+        <text x="160" y="34" fill="#FF5E1A" fontSize="6.5" fontFamily="JetBrains Mono, monospace">
+          LIVE WS STREAM
+        </text>
+        <text x="199" y="51" fill="#D4FF00" fontSize="7.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [PULSE STREAM]
+        </text>
+        <text x="199" y="61" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          (WS)
+        </text>
+
+        <line x1="256" y1="44" x2="276" y2="44" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="274,41 280,44 274,47" fill="#D4FF00" />
+
+        {/* Node 3: [SERVERPOD 4.2.0 + RELIC] */}
+        <rect x="280" y="20" width="106" height="48" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="333" y="37" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          RATE-LIMIT + RPC
+        </text>
+        <text x="333" y="51" fill="#F4F4F0" fontSize="7" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [SERVERPOD 4.2.0
+        </text>
+        <text x="333" y="61" fill="#D4FF00" fontSize="7" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          + RELIC]
+        </text>
+
+        {/* Elbow to Bottom Row */}
+        <path
+          d="M 333 68 L 333 92"
+          fill="none"
+          stroke="#D4FF00"
+          strokeWidth="1"
+          className="svg-flow-dash"
+        />
+        <polygon points="330,90 333,96 336,90" fill="#D4FF00" />
+
+        {/* Node 4: [POSTGRESQL CLOUD] */}
+        <rect x="216" y="96" width="170" height="46" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="301" y="113" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          STATUSUPDATE TIMELINES
+        </text>
+        <text x="301" y="129" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [POSTGRESQL CLOUD]
+        </text>
+
+        {/* Flow left to Post-Mortem */}
+        <line x1="216" y1="119" x2="180" y2="119" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="182,116 176,119 182,122" fill="#D4FF00" />
+
+        {/* Node 5: POST-MORTEM .MD */}
+        <rect x="14" y="96" width="162" height="46" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="95" y="113" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          ONE-CLICK MTTR COMPILER
+        </text>
+        <text x="95" y="129" fill="#D4FF00" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          POST-MORTEM .MD
+        </text>
+      </svg>
+    );
+  }
+
   if (type === 'reverse') {
     return (
       <svg

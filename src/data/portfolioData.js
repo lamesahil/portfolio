@@ -75,9 +75,90 @@ export const FEATURED_PROJECTS = [
     },
   },
   {
-    id: 'reverse-eng',
+    id: 'incident-pulse',
     index: '02',
-    superLabel: '02 // THE SECOND-BORN STAR',
+    superLabel: '02 // CODESTORM HACKATHON (IGDTUW) • SOLO BUILD',
+    title: 'Incident Pulse',
+    meta: 'Full-Stack • WebSockets • Serverpod Cloud',
+    categories: ['FULL-STACK & SECURITY', 'SYSTEMS & GEO'],
+    badge: 'CODESTORM HACKATHON (IGDTUW) • SOLO BUILD',
+    pitch:
+      'Real-time incident & service status command center with live WebSocket streaming and one-click automated post-mortem reports.',
+    details:
+      'Full-stack incident command center engineered on Serverpod 4.2.0, Dart 3.14.4, Flutter Web 3.50.4, and PostgreSQL with persistent live streaming and zero-login interactive demo sandboxing.',
+    highlights: [
+      'Real-Time WebSocket Streaming via PulseStreamEndpoint (MessageScope.auto) with auto-reconnect indicator',
+      'One-Click Post-Mortem Generator compiling severity, MTTR & StatusUpdate timelines from PostgreSQL into Markdown',
+      'Interactive Guest Demo Mode ("Simulate Outage" / "Resolve") guarded by 60/min token-bucket rate limiting & idempotency',
+      'Obsidian Terminal UI with slashed-zero monospace metrics, shimmer skeletons & embedded 45–60s walkthrough demo',
+    ],
+    stack: [
+      'Serverpod 4.2.0',
+      'Dart 3.14.4',
+      'Flutter Web 3.50.4',
+      'PostgreSQL',
+      'WebSockets',
+      'Serverpod Cloud',
+    ],
+    links: [
+      {
+        label: 'LAUNCH LIVE APP',
+        href: 'https://incident-pulse-cs.serverpod.space/',
+        primary: true,
+      },
+      {
+        label: 'GITHUB REPO',
+        href: 'https://github.com/lamesahil/incident-pulse',
+        primary: false,
+      },
+    ],
+    diagramType: 'incident-pulse',
+    caseStudy: {
+      metrics: [
+        'Serverpod 4.2.0 + Dart 3.14.4',
+        'Flutter Web 3.50.4',
+        '60 Actions/Min Token Bucket',
+        'Live Serverpod Cloud',
+      ],
+      problem:
+        'Incident teams lose critical minutes refreshing static status dashboards, coordinating manual outage updates, and assembling post-mortem timelines across scattered database logs.',
+      pipeline: [
+        'Flutter Web Client (Obsidian Terminal UI)',
+        'PulseStreamEndpoint WebSockets (session.messages + MessageScope.auto)',
+        'Serverpod 4.2.0 + Relic Backend (Idempotency & Token-Bucket Rate Limiter)',
+        'PostgreSQL Cloud (Services, Incidents & StatusUpdate Timelines)',
+        'One-Click Automated Markdown Post-Mortem Compiler',
+      ],
+      decisions:
+        'Chose Serverpod 4.2.0 built-in WebSocket message streams over polling for sub-second multi-client sync, compiled Markdown post-mortems deterministically from PostgreSQL without external API keys, and locked down Guest Demo mutations with per-session 60/min token-bucket rate limiting plus soft-locked core services.',
+      architectureHighlights: [
+        {
+          title: 'Real-Time WebSocket Streaming',
+          detail:
+            'Live incident & status updates pushed across connected clients via PulseStreamEndpoint (session.messages with MessageScope.auto), no page refresh needed, plus auto-reconnect indicator.',
+        },
+        {
+          title: 'One-Click Post-Mortem Generator',
+          detail:
+            'Compiles severity, affected services, MTTR/duration, and chronological StatusUpdate timelines straight from PostgreSQL into copyable Markdown reports (zero external API keys).',
+        },
+        {
+          title: 'Interactive Guest Demo Mode',
+          detail:
+            'Zero-login sandbox with "Simulate Outage" and one-click "Resolve", protected by per-session token-bucket rate limiting (60 actions/min), idempotency checks, and soft-locked core services.',
+        },
+        {
+          title: 'Obsidian Terminal UI',
+          detail:
+            'Command-center layout with slashed-zero monospace metrics, shimmer skeleton loaders, visible keyboard focus rings, responsive design, and an embedded 45–60s walkthrough demo video in the left sidebar.',
+        },
+      ],
+    },
+  },
+  {
+    id: 'reverse-eng',
+    index: '03',
+    superLabel: '03 // THE SECOND-BORN STAR',
     title: 'REVERSE.ENG',
     meta: 'RAG • pgvector • Full-Stack',
     categories: ['AGENTIC AI', 'FULL-STACK & SECURITY'],
@@ -107,8 +188,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'guardpost',
-    index: '03',
-    superLabel: '03 // ZERO-TRUST UTILITY',
+    index: '04',
+    superLabel: '04 // ZERO-TRUST UTILITY',
     title: 'GuardPost (Artifact Firewall)',
     meta: 'Client-Side Security • Privacy',
     categories: ['FULL-STACK & SECURITY'],
@@ -141,8 +222,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'onthespot',
-    index: '04',
-    superLabel: '04 // HYPERLOCAL DISPATCH',
+    index: '05',
+    superLabel: '05 // HYPERLOCAL DISPATCH',
     title: 'OnTheSpot',
     meta: 'Geospatial • Native Browser APIs',
     categories: ['SYSTEMS & GEO'],
@@ -172,8 +253,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'valid8',
-    index: '05',
-    superLabel: '05 // STARTUP VALIDATION',
+    index: '06',
+    superLabel: '06 // STARTUP VALIDATION',
     title: 'Valid8.ai',
     meta: 'AI Product • National Hackathon',
     categories: ['AGENTIC AI'],
@@ -203,7 +284,7 @@ export const FEATURED_PROJECTS = [
 export const COMPACT_EXPERIMENTS = [
   {
     id: 'loomverify',
-    index: '06.A',
+    index: '07.A',
     title: 'LoomVerify',
     category: 'FULL-STACK & SECURITY',
     meta: 'Verification Platform',
@@ -212,7 +293,7 @@ export const COMPACT_EXPERIMENTS = [
   },
   {
     id: 'aethra',
-    index: '06.B',
+    index: '07.B',
     title: 'Aethra',
     category: 'AGENTIC AI',
     meta: 'HackNext • ML Healthcare',
@@ -221,7 +302,7 @@ export const COMPACT_EXPERIMENTS = [
   },
   {
     id: 'nexus-cinemetrics',
-    index: '06.C',
+    index: '07.C',
     title: 'Nexus & CineMetrics',
     category: 'FULL-STACK & SECURITY',
     meta: '3D Web • Cinema Analytics',

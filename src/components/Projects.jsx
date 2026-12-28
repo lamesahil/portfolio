@@ -75,6 +75,17 @@ function FeaturedProjectCard({ project, onSelect }) {
           <p className="mt-3 text-sm leading-relaxed text-[#8E8E98] sm:text-base">
             {project.details}
           </p>
+
+          {project.highlights && (
+            <ul className="mt-4 space-y-1.5 border-l border-[#27272E] pl-3.5 text-xs leading-relaxed text-[#F4F4F0]/90 sm:text-sm">
+              {project.highlights.map((item) => (
+                <li key={item} className="flex items-start gap-2">
+                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-[#D4FF00]" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
 
         <div className="flex flex-col gap-4 border-t border-[#27272E] pt-5">
@@ -210,7 +221,7 @@ export default function Projects() {
             <div className="mb-4 flex items-center justify-between font-mono text-xs uppercase tracking-[0.06em] text-[#8E8E98]">
               <span className="flex items-center gap-2 text-[#F4F4F0]">
                 <Layers className="h-4 w-4 shrink-0 text-[#8E8E98]" strokeWidth={1.5} />
-                <span>06 // MORE SHIPPED BUILDS</span>
+                <span>07 // MORE SHIPPED BUILDS</span>
               </span>
               <span>DEPLOYED &amp; LIVE</span>
             </div>

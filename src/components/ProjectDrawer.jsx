@@ -200,6 +200,30 @@ export default function ProjectDrawer({ project, onClose }) {
                 </div>
               )}
 
+              {/* Detailed Architecture Capabilities (when provided) */}
+              {project.caseStudy?.architectureHighlights && (
+                <div className="border border-[#27272E] bg-[#141418] p-5">
+                  <div className="font-mono text-xs uppercase tracking-[0.06em] text-[#D4FF00]">
+                    04 // CORE CAPABILITIES &amp; ARCHITECTURE
+                  </div>
+                  <div className="mt-4 space-y-3">
+                    {project.caseStudy.architectureHighlights.map((cap) => (
+                      <div
+                        key={cap.title}
+                        className="border border-[#27272E] bg-[#0B0B0D] p-3.5"
+                      >
+                        <div className="font-mono text-xs font-medium uppercase tracking-[0.04em] text-[#F4F4F0]">
+                          {cap.title}
+                        </div>
+                        <p className="mt-1.5 text-xs leading-relaxed text-[#8E8E98] sm:text-sm">
+                          {cap.detail}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Stack + External Links */}
               <div className="space-y-4 border-t border-[#27272E] pt-6">
                 <div className="flex flex-wrap gap-2">
