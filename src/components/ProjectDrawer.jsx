@@ -238,18 +238,32 @@ export default function ProjectDrawer({ project, onClose }) {
                 </div>
 
                 <div className="flex flex-wrap gap-3 pt-2">
-                  {project.links.map((link) => (
+                  {project.liveUrl && (
                     <a
-                      key={link.label}
-                      href={link.href}
+                      href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex h-11 items-center gap-2 border border-[#D4FF00] bg-[#D4FF00] px-5 font-mono text-xs font-medium uppercase tracking-[0.06em] text-[#0B0B0D] transition-colors duration-150 hover:border-[#F4F4F0] hover:bg-[#F4F4F0]"
+                      className="inline-flex min-h-[44px] items-center gap-2 border border-[#D4FF00] bg-[#D4FF00] px-5 font-mono text-xs font-bold uppercase tracking-[0.06em] text-[#0B0B0D] transition-colors duration-150 hover:border-[#F4F4F0] hover:bg-[#F4F4F0]"
                     >
-                      <span>{link.label}</span>
+                      <span>LAUNCH LIVE APP</span>
                       <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.5} />
                     </a>
-                  ))}
+                  )}
+                  {project.repoUrl && (
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex min-h-[44px] items-center gap-2 border px-5 font-mono text-xs font-medium uppercase tracking-[0.06em] transition-colors duration-150 ${
+                        project.liveUrl
+                          ? 'border-[#27272E] bg-[#141418] text-[#F4F4F0] hover:border-[#D4FF00] hover:text-[#D4FF00]'
+                          : 'border-[#D4FF00] bg-[#D4FF00] font-bold text-[#0B0B0D] hover:border-[#F4F4F0] hover:bg-[#F4F4F0]'
+                      }`}
+                    >
+                      <span>{project.repoLabel || 'GITHUB REPO'}</span>
+                      <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.5} />
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

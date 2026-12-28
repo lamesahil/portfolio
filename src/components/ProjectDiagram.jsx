@@ -382,9 +382,9 @@ export default function ProjectDiagram({ type }) {
     );
   }
 
-  // valid8
-  return (
-    <svg
+  if (type === 'valid8') {
+    return (
+      <svg
       viewBox="0 0 400 160"
       className="h-full w-full"
       role="img"
@@ -440,6 +440,237 @@ export default function ProjectDiagram({ type }) {
       <line x1="14" y1="134" x2="386" y2="134" stroke="#27272E" strokeWidth="1" />
       <text x="14" y="148" fill="#8E8E98" fontSize="7.5" fontFamily="JetBrains Mono, monospace">
         ALL INDIA HACKATHON 2026 • PHASE 2 SHORTLIST
+      </text>
+    </svg>
+  );
+  }
+
+  if (type === 'nexus') {
+    return (
+      <svg
+        viewBox="0 0 400 160"
+        className="h-full w-full"
+        role="img"
+        aria-label="Nexus 3D pipeline: GOOGLE OAUTH to REACT THREE FIBER to RAWG API to MONGODB ATLAS"
+      >
+        {gridPattern('grid-nx')}
+        <rect width="400" height="160" fill="#0B0B0D" />
+        <rect width="400" height="160" fill="url(#grid-nx)" />
+
+        <rect x="14" y="38" width="84" height="72" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="56" y="55" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          IDENTITY
+        </text>
+        <text x="56" y="78" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          GOOGLE
+        </text>
+        <text x="56" y="92" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          OAUTH
+        </text>
+
+        <line x1="98" y1="74" x2="118" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="116,71 122,74 116,77" fill="#D4FF00" />
+
+        <rect x="122" y="38" width="112" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <circle cx="133" cy="51" r="2.5" fill="#FF5E1A" />
+        <text x="142" y="54" fill="#FF5E1A" fontSize="6.5" fontFamily="JetBrains Mono, monospace">
+          WEBGL CORE
+        </text>
+        <text x="178" y="78" fill="#D4FF00" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [THREE.JS
+        </text>
+        <text x="178" y="92" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          R3F SCENE]
+        </text>
+
+        <line x1="234" y1="74" x2="254" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="252,71 258,74 252,77" fill="#D4FF00" />
+
+        <rect x="258" y="38" width="128" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="322" y="55" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          RAWG + PERSISTENCE
+        </text>
+        <text x="322" y="78" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          EXPRESS API +
+        </text>
+        <text x="322" y="92" fill="#D4FF00" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          MONGODB ATLAS
+        </text>
+
+        <line x1="14" y1="134" x2="386" y2="134" stroke="#27272E" strokeWidth="1" />
+        <text x="14" y="148" fill="#8E8E98" fontSize="7.5" fontFamily="JetBrains Mono, monospace">
+          3D WEBGL TRACKER • METACRITIC HYDRATION • ENCRYPTED LOGS
+        </text>
+      </svg>
+    );
+  }
+
+  if (type === 'cinemetrics') {
+    return (
+      <svg
+        viewBox="0 0 400 160"
+        className="h-full w-full"
+        role="img"
+        aria-label="CineMetrics pipeline: JWT AUTH to TMDB HYDRATOR to MONGODB to ANALYTICS"
+      >
+        {gridPattern('grid-cm')}
+        <rect width="400" height="160" fill="#0B0B0D" />
+        <rect width="400" height="160" fill="url(#grid-cm)" />
+
+        <rect x="14" y="38" width="76" height="72" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="52" y="55" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          SESSION
+        </text>
+        <text x="52" y="83" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          JWT AUTH
+        </text>
+
+        <line x1="90" y1="74" x2="112" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="110,71 116,74 110,77" fill="#D4FF00" />
+
+        <rect x="116" y="38" width="88" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="160" y="55" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          METADATA
+        </text>
+        <text x="160" y="83" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [TMDB API]
+        </text>
+
+        <line x1="204" y1="74" x2="226" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="224,71 230,74 224,77" fill="#D4FF00" />
+
+        <rect x="230" y="38" width="74" height="72" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="267" y="55" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          STORE
+        </text>
+        <text x="267" y="83" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          MONGODB
+        </text>
+
+        <line x1="304" y1="74" x2="322" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="320,71 326,74 320,77" fill="#D4FF00" />
+
+        <rect x="326" y="38" width="60" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="356" y="74" fill="#D4FF00" fontSize="7.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          GENRE
+        </text>
+        <text x="356" y="87" fill="#D4FF00" fontSize="7.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          METRICS
+        </text>
+
+        <line x1="14" y1="134" x2="386" y2="134" stroke="#27272E" strokeWidth="1" />
+        <text x="14" y="148" fill="#8E8E98" fontSize="7.5" fontFamily="JetBrains Mono, monospace">
+          WATCHED / PENDING QUEUES • GENRE + RATING AGGREGATION
+        </text>
+      </svg>
+    );
+  }
+
+  if (type === 'pulsebridge') {
+    return (
+      <svg
+        viewBox="0 0 400 160"
+        className="h-full w-full"
+        role="img"
+        aria-label="PulseBridge pipeline: 10 BIOPSY FEATURES to STANDARDSCALER to LOGISTIC REGRESSION to RISK SCORE"
+      >
+        {gridPattern('grid-pb')}
+        <rect width="400" height="160" fill="#0B0B0D" />
+        <rect width="400" height="160" fill="url(#grid-pb)" />
+
+        <rect x="14" y="38" width="102" height="72" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="65" y="55" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          CLINICAL INPUT
+        </text>
+        <text x="65" y="78" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          10 BIOPSY
+        </text>
+        <text x="65" y="92" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          FEATURES
+        </text>
+
+        <line x1="116" y1="74" x2="140" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="138,71 144,74 138,77" fill="#D4FF00" />
+
+        <rect x="144" y="38" width="112" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="200" y="55" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          SCIKIT-LEARN
+        </text>
+        <text x="200" y="78" fill="#F4F4F0" fontSize="7.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [STANDARDSCALER
+        </text>
+        <text x="200" y="92" fill="#D4FF00" fontSize="7.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          + LOGREG]
+        </text>
+
+        <line x1="256" y1="74" x2="280" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="278,71 284,74 278,77" fill="#D4FF00" />
+
+        <rect x="284" y="38" width="102" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <circle cx="295" cy="51" r="2.5" fill="#FF5E1A" />
+        <text x="304" y="54" fill="#FF5E1A" fontSize="6.5" fontFamily="JetBrains Mono, monospace">
+          STREAMLIT
+        </text>
+        <text x="335" y="78" fill="#D4FF00" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          BENIGN /
+        </text>
+        <text x="335" y="92" fill="#D4FF00" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          MALIGNANT
+        </text>
+
+        <line x1="14" y1="134" x2="386" y2="134" stroke="#27272E" strokeWidth="1" />
+        <text x="14" y="148" fill="#8E8E98" fontSize="7.5" fontFamily="JetBrains Mono, monospace">
+          MEAN IMPUTATION • PLOTLY + SEABORN DIAGNOSTICS
+        </text>
+      </svg>
+    );
+  }
+
+  // loomverify
+  return (
+    <svg
+      viewBox="0 0 400 160"
+      className="h-full w-full"
+      role="img"
+      aria-label="LoomVerify pipeline: ARTIFACT INPUT to VERIFICATION ENGINE to AUDIT TRAIL"
+    >
+      {gridPattern('grid-lv')}
+      <rect width="400" height="160" fill="#0B0B0D" />
+      <rect width="400" height="160" fill="url(#grid-lv)" />
+
+      <rect x="14" y="38" width="104" height="72" fill="#141418" stroke="#27272E" strokeWidth="1" />
+      <text x="66" y="55" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+        CLAIM
+      </text>
+      <text x="66" y="83" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+        ARTIFACT
+      </text>
+
+      <line x1="118" y1="74" x2="144" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+      <polygon points="142,71 148,74 142,77" fill="#D4FF00" />
+
+      <rect x="148" y="38" width="104" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+      <text x="200" y="55" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+        TRUST CHECKS
+      </text>
+      <text x="200" y="83" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+        [LOOMVERIFY]
+      </text>
+
+      <line x1="252" y1="74" x2="278" y2="74" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+      <polygon points="276,71 282,74 276,77" fill="#D4FF00" />
+
+      <rect x="282" y="38" width="104" height="72" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+      <text x="334" y="55" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+        VERIFIED ✓
+      </text>
+      <text x="334" y="83" fill="#D4FF00" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+        AUDIT TRAIL
+      </text>
+
+      <line x1="14" y1="134" x2="386" y2="134" stroke="#27272E" strokeWidth="1" />
+      <text x="14" y="148" fill="#8E8E98" fontSize="7.5" fontFamily="JetBrains Mono, monospace">
+        DIGITAL VERIFICATION • EDGE DEPLOYED ON VERCEL
       </text>
     </svg>
   );
