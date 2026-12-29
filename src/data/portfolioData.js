@@ -28,7 +28,7 @@ export const HERO_HEADLINES = [
 export const STATS = [
   { value: '9.11 / 10', label: 'ALL 3 SEM AVG CGPA (B.E. IT @ TCET)' },
   { value: '#6 TOP 10', label: 'ORCHESTRATE AI CHALLENGE (98/100)' },
-  { value: '5 LIVE', label: 'PRODUCTION APPS (+1 AI REPO)' },
+  { value: '5 LIVE', label: 'DEPLOYED APPS (+1 AI REPO)' },
 ];
 
 export const PROJECT_CATEGORIES = [
@@ -114,45 +114,9 @@ export const FEATURED_PROJECTS = [
     },
   },
   {
-    id: 'reverse-eng',
-    index: '02',
-    superLabel: '02 // AGENTIC CODEBASE RAG',
-    title: 'REVERSE.ENG',
-    meta: 'RAG • PGVECTOR • VERCEL',
-    categories: ['AGENTIC AI', 'FULL-STACK & SECURITY'],
-    badge: 'LIVE RAG • 2026',
-    pitch: 'Agentic AI codebase exploration and architectural chat engine',
-    details:
-      'Built with React, Node.js, Express, Supabase (pgvector), Clerk Auth, and Gemini API to index multi-file repositories and answer deep structural queries.',
-    highlights: [
-      'Semantic repository chunking and indexing stored inside Supabase pgvector for fast cosine retrieval',
-      'Express & Node.js RAG orchestrator grounding Gemini answers in concrete source modules',
-      'Authenticated multi-user workspace isolation managed through Clerk Auth sessions',
-      'Deployed live on Vercel for instant repository exploration and architectural chat',
-    ],
-    stack: ['React', 'Node.js', 'Express', 'Supabase pgvector', 'Clerk', 'Gemini API'],
-    liveUrl: 'https://reverse-eng.vercel.app/',
-    repoUrl: 'https://github.com/lamesahil/reverse-eng',
-    diagramType: 'reverse',
-    caseStudy: {
-      metrics: ['pgvector Semantic Index', 'Clerk Auth', 'MERN + Supabase'],
-      problem:
-        'Onboarding onto unfamiliar multi-file codebases takes hours of manual grep and fragile symbol tracing.',
-      pipeline: [
-        'Repo Ingestion',
-        'Semantic Chunking',
-        'Supabase (pgvector) Index',
-        'Express/Node RAG Orchestrator',
-        'Gemini Architectural Chat UI (Clerk Auth)',
-      ],
-      decisions:
-        'Combined file-level semantic chunking with pgvector cosine retrieval and strict Clerk session isolation so architectural answers cite concrete source modules.',
-    },
-  },
-  {
     id: 'guardpost',
-    index: '03',
-    superLabel: '03 // ZERO-TRUST SECURITY UTILITY',
+    index: '02',
+    superLabel: '02 // ZERO-TRUST SECURITY UTILITY',
     title: 'GuardPost (Artifact Firewall)',
     meta: 'REACT • EXPRESS • VERCEL',
     categories: ['FULL-STACK & SECURITY'],
@@ -187,8 +151,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'nexus',
-    index: '04',
-    superLabel: '04 // IMMERSIVE 3D FULL-STACK',
+    index: '03',
+    superLabel: '03 // IMMERSIVE 3D FULL-STACK',
     title: 'Nexus 3D',
     meta: 'THREE.JS • MERN • VERCEL',
     categories: ['FULL-STACK & SECURITY'],
@@ -223,8 +187,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'cinemetrics',
-    index: '05',
-    superLabel: '05 // DATA-DRIVEN FILM ANALYTICS',
+    index: '04',
+    superLabel: '04 // DATA-DRIVEN FILM ANALYTICS',
     title: 'CineMetrics',
     meta: 'MERN • TMDB API • VERCEL',
     categories: ['FULL-STACK & SECURITY'],
@@ -292,6 +256,37 @@ export const REPO_ONLY_PROJECTS = [
       ],
       decisions:
         'Deterministic AST slicing reduced token bloat while isolated Docker containers guaranteed zero untrusted code execution on host, with automatic rollback on failed verification.',
+    },
+  },
+  {
+    id: 'reverse-eng',
+    index: '02',
+    superLabel: 'REPO 02 // AGENTIC CODEBASE RAG',
+    title: 'REVERSE.ENG',
+    category: 'AGENTIC AI',
+    categories: ['AGENTIC AI', 'FULL-STACK & SECURITY'],
+    meta: 'RAG • pgvector • Full-Stack',
+    badge: 'VECTOR RAG ENGINE',
+    pitch: 'Agentic AI codebase exploration and architectural chat engine',
+    description:
+      'Built with React, Node.js, Express, Supabase (pgvector), Clerk Auth, and Gemini API to index multi-file repositories and answer deep structural queries.',
+    stack: ['React', 'Node.js', 'Express', 'Supabase pgvector', 'Clerk', 'Gemini API'],
+    liveUrl: 'https://reverse-eng.vercel.app/',
+    repoUrl: 'https://github.com/lamesahil/reverse-eng',
+    diagramType: 'reverse',
+    caseStudy: {
+      metrics: ['pgvector Semantic Index', 'Clerk Auth', 'MERN + Supabase'],
+      problem:
+        'Onboarding onto unfamiliar multi-file codebases takes hours of manual grep and fragile symbol tracing.',
+      pipeline: [
+        'Repo Ingestion',
+        'Semantic Chunking',
+        'Supabase (pgvector) Index',
+        'Express/Node RAG Orchestrator',
+        'Gemini Architectural Chat UI (Clerk Auth)',
+      ],
+      decisions:
+        'Combined file-level semantic chunking with pgvector cosine retrieval and strict Clerk session isolation so architectural answers cite concrete source modules.',
     },
   },
 ];

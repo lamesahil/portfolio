@@ -213,16 +213,31 @@ function RepoProjectCard({ project, onSelect }) {
           <span>]</span>
         </span>
 
-        <a
-          href={project.repoUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={(e) => e.stopPropagation()}
-          className="inline-flex min-h-[44px] items-center gap-1.5 border border-[#27272E] bg-[#0B0B0D] px-3.5 font-mono text-xs font-medium uppercase tracking-[0.06em] text-[#F4F4F0] transition-colors duration-150 hover:border-[#D4FF00] hover:text-[#D4FF00]"
-        >
-          <span>{project.repoLabel || 'GITHUB REPO'}</span>
-          <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.5} />
-        </a>
+        <div className="flex shrink-0 flex-wrap gap-2">
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="inline-flex min-h-[44px] items-center gap-1.5 border border-[#D4FF00] bg-[#D4FF00] px-3.5 font-mono text-xs font-bold uppercase tracking-[0.06em] text-[#0B0B0D] transition-colors duration-150 hover:border-[#F4F4F0] hover:bg-[#F4F4F0]"
+            >
+              <span>LIVE APP</span>
+              <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.5} />
+            </a>
+          )}
+
+          <a
+            href={project.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
+            className="inline-flex min-h-[44px] items-center gap-1.5 border border-[#27272E] bg-[#0B0B0D] px-3.5 font-mono text-xs font-medium uppercase tracking-[0.06em] text-[#F4F4F0] transition-colors duration-150 hover:border-[#D4FF00] hover:text-[#D4FF00]"
+          >
+            <span>{project.repoLabel || 'GITHUB REPO'}</span>
+            <ArrowUpRight className="h-4 w-4 shrink-0" strokeWidth={1.5} />
+          </a>
+        </div>
       </div>
     </article>
   );
@@ -327,10 +342,10 @@ export default function Projects() {
             <div className="mb-4 flex items-center justify-between font-mono text-xs uppercase tracking-[0.06em] text-[#8E8E98]">
               <span className="flex items-center gap-2 text-[#F4F4F0]">
                 <Layers className="h-4 w-4 shrink-0 text-[#8E8E98]" strokeWidth={1.5} />
-                <span>REPO-ONLY &amp; ARCHITECTURE ARCHIVES</span>
+                <span>AGENTIC AI &amp; ARCHITECTURE BUILDS</span>
               </span>
               <span className="tabular-nums">
-                {String(filteredRepos.length).padStart(2, '0')} SOURCE BUILDS
+                {String(filteredRepos.length).padStart(2, '0')} BUILDS
               </span>
             </div>
 
