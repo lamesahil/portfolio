@@ -18,7 +18,7 @@ const TELEMETRY_ROWS = [
 const OPERATING_PRINCIPLES = [
   {
     title: '01 // EXECUTION OVER TUTORIALS',
-    body: 'Built and deployed 4 live full-stack apps and 2 agentic AI engines from scratch rather than passive coursework.',
+    body: 'Built and deployed 5 live full-stack & AI apps (+1 Docker/AST self-healing repo) from scratch rather than passive coursework.',
   },
   {
     title: '02 // DETERMINISTIC + AI SYSTEMS',

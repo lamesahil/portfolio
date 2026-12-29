@@ -334,7 +334,11 @@ export default function Projects() {
               </span>
             </div>
 
-            <div className="grid gap-4 md:grid-cols-2">
+            <div
+              className={`grid gap-4 ${
+                filteredRepos.length === 1 ? 'grid-cols-1' : 'md:grid-cols-2'
+              }`}
+            >
               {filteredRepos.map((repoProject) => (
                 <RepoProjectCard
                   key={repoProject.id}
