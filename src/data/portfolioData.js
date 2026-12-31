@@ -28,7 +28,7 @@ export const HERO_HEADLINES = [
 export const STATS = [
   { value: '9.11 / 10', label: 'ALL 3 SEM AVG CGPA (B.E. IT @ TCET)' },
   { value: '#6 TOP 10', label: 'ORCHESTRATE AI CHALLENGE (98/100)' },
-  { value: '5 LIVE', label: 'DEPLOYED APPS (+1 AI REPO)' },
+  { value: '6 LIVE', label: 'DEPLOYED APPS (+1 AI REPO)' },
 ];
 
 export const PROJECT_CATEGORIES = [
@@ -43,9 +43,82 @@ export const PROJECT_CATEGORIES = [
  */
 export const FEATURED_PROJECTS = [
   {
-    id: 'incident-pulse',
+    id: 'the-kraving-korner',
     index: '01',
-    superLabel: '01 // CODESTORM HACKATHON (IGDTUW)',
+    superLabel: '01 // CLIENT PROJECT · FULL-STACK MERN',
+    title: 'The Kraving Korner',
+    meta: 'MERN • CLOUDINARY • VERCEL',
+    categories: ['FULL-STACK & SECURITY'],
+    badge: 'CLIENT PROJECT · LIVE',
+    pitch:
+      'Production recipe CMS built for a client on the pure MERN stack ("Recipes you\'ll krave."), featuring staged instructions, grouped text-only ingredient tables, a fraction-aware serving scaler, Google OAuth RBAC, and Cloudinary media cleanup.',
+    details:
+      'Built and shipped for a real client on MongoDB Atlas, Express, React, and Node.js — deployed on Vercel Serverless with a permanent 308 redirect from the legacy URL to the-kraving-korner.vercel.app.',
+    highlights: [
+      'Client-Tailored CMS: Optional staged instructions (stepStages, per-step checkboxes, print break rules, JSON-LD HowToSection), grouped 2-column INGREDIENT | QUANTITY hairline table, and 1x/2x/4x Unicode-fraction serving scaler',
+      'Auth & Security Hardening: Dual-admin Google OAuth with host-only httpOnly / Secure / SameSite=Lax JWT cookies, ADMIN_EMAILS allowlist, Helmet COOP (same-origin-allow-popups) & CSP headers, rate limiting, and Zod validation',
+      'Media, Search & UX: Cloudinary uploads with public_id orphan cleanup, 4 MB Multer + magic-byte checks, Draft/Publish isolation, pagination, MongoDB compound/text indexes, AbortController search, multi-cuisine filtering, and SVG kitchen hero with Web Audio API SFX',
+      'Deployment: Pure MERN on Vercel Serverless (api/index.js, cached Mongoose, trust proxy) with permanent 308 legacy redirect and automated Vitest server tests',
+    ],
+    stack: [
+      'MongoDB Atlas',
+      'Express',
+      'React',
+      'Node.js',
+      'Cloudinary',
+      'Google OAuth',
+      'Zod',
+      'Vercel',
+    ],
+    liveUrl: 'https://the-kraving-korner.vercel.app',
+    repoUrl: 'https://github.com/lamesahil/the-kraving-korner',
+    diagramType: 'the-kraving-korner',
+    caseStudy: {
+      metrics: [
+        'Client Project · Live',
+        'Pure MERN Stack',
+        'Vercel Serverless',
+        'Vitest Server Tests',
+      ],
+      problem:
+        'The client needed a self-managed recipe CMS supporting multi-stage cooking workflows, accurate fraction-aware scaling, secure dual-admin editing, and clean media lifecycle management without bloated third-party CMS lock-in.',
+      pipeline: [
+        'React SPA (SVG Kitchen Hero + Web Audio API SFX + AbortController Search)',
+        'Vercel Serverless Entry (api/index.js, Trust Proxy, Rate Limiting & Helmet CSP)',
+        'Dual-Admin Google OAuth (httpOnly / Secure / SameSite=Lax JWT + ADMIN_EMAILS + Zod)',
+        'MongoDB Atlas (Cached Mongoose, Compound/Text Indexes & Draft/Publish Isolation)',
+        'Cloudinary Pipeline (4 MB Multer, Magic-Byte Checks & public_id Orphan Cleanup)',
+      ],
+      decisions:
+        'Cached the Mongoose connection for Vercel Serverless reuse, enforced host-only httpOnly / Secure / SameSite=Lax session cookies behind an ADMIN_EMAILS allowlist with COOP (same-origin-allow-popups) and CSP headers, and handled 1x/2x/4x Unicode-fraction scaling (ranges, mixed fractions, dual units) deterministically on the client.',
+      architectureHighlights: [
+        {
+          title: 'Client-Tailored CMS',
+          detail:
+            'Built around real client workflows with optional staged instructions (stepStages with per-step checkboxes, print break rules, and JSON-LD HowToSection), optional grouped ingredients in a unified 2-column INGREDIENT | QUANTITY hairline table (zero placeholder boxes), and a 1x/2x/4x Unicode-fraction serving scaler (ranges, mixed fractions, and dual units).',
+        },
+        {
+          title: 'Auth & Security Hardening',
+          detail:
+            'Dual-admin Google OAuth with host-only httpOnly / Secure / SameSite=Lax JWT session cookies, ADMIN_EMAILS allowlist guarding mutations and drafts, Helmet with COOP (same-origin-allow-popups) & CSP headers, rate limiting, and Zod payload validation.',
+        },
+        {
+          title: 'Media, Search & UX',
+          detail:
+            'Cloudinary uploads with public_id orphan cleanup, 4 MB Multer + magic-byte checks, Draft/Publish isolation, server-side pagination, MongoDB compound/text indexes, debounced AbortController search, multi-cuisine filtering (including Korean), and an interactive illustrated SVG kitchen hero with zero-asset Web Audio API SFX.',
+        },
+        {
+          title: 'Deployment',
+          detail:
+            'Pure MERN deployed on Vercel Serverless (api/index.js, cached Mongoose connection, trust proxy) with a permanent 308 redirect from the legacy URL to the-kraving-korner.vercel.app, backed by automated Vitest server tests.',
+        },
+      ],
+    },
+  },
+  {
+    id: 'incident-pulse',
+    index: '02',
+    superLabel: '02 // CODESTORM HACKATHON (IGDTUW)',
     title: 'Incident Pulse',
     meta: 'SERVERPOD • WEBSOCKETS • CLOUD',
     categories: ['FULL-STACK & SECURITY'],
@@ -115,8 +188,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'guardpost',
-    index: '02',
-    superLabel: '02 // ZERO-TRUST SECURITY UTILITY',
+    index: '03',
+    superLabel: '03 // ZERO-TRUST SECURITY UTILITY',
     title: 'GuardPost (Artifact Firewall)',
     meta: 'REACT • EXPRESS • VERCEL',
     categories: ['FULL-STACK & SECURITY'],
@@ -151,8 +224,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'nexus',
-    index: '03',
-    superLabel: '03 // IMMERSIVE 3D FULL-STACK',
+    index: '04',
+    superLabel: '04 // IMMERSIVE 3D FULL-STACK',
     title: 'Nexus 3D',
     meta: 'THREE.JS • MERN • VERCEL',
     categories: ['FULL-STACK & SECURITY'],
@@ -187,8 +260,8 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'cinemetrics',
-    index: '04',
-    superLabel: '04 // DATA-DRIVEN FILM ANALYTICS',
+    index: '05',
+    superLabel: '05 // DATA-DRIVEN FILM ANALYTICS',
     title: 'CineMetrics',
     meta: 'MERN • TMDB API • VERCEL',
     categories: ['FULL-STACK & SECURITY'],

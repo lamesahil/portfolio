@@ -98,6 +98,96 @@ export default function ProjectDiagram({ type }) {
     );
   }
 
+  if (type === 'the-kraving-korner') {
+    return (
+      <svg
+        viewBox="0 0 400 160"
+        className="h-full w-full"
+        role="img"
+        aria-label="The Kraving Korner pipeline: REACT SPA to GOOGLE OAUTH plus ZOD RBAC to VERCEL EXPRESS API to MONGODB ATLAS to CLOUDINARY CDN"
+      >
+        {gridPattern('grid-kk')}
+        <rect width="400" height="160" fill="#0B0B0D" />
+        <rect width="400" height="160" fill="url(#grid-kk)" />
+
+        {/* Node 1: REACT SPA / CMS */}
+        <rect x="14" y="20" width="104" height="48" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="66" y="37" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          SVG HERO + SFX
+        </text>
+        <text x="66" y="51" fill="#F4F4F0" fontSize="7.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          REACT SPA
+        </text>
+        <text x="66" y="61" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          RECIPE CMS
+        </text>
+
+        <line x1="118" y1="44" x2="138" y2="44" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="136,41 142,44 136,47" fill="#D4FF00" />
+
+        {/* Node 2: [OAUTH + ZOD RBAC] */}
+        <rect x="142" y="20" width="114" height="48" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <circle cx="152" cy="31" r="2.5" fill="#FF5E1A" />
+        <text x="160" y="34" fill="#FF5E1A" fontSize="6.5" fontFamily="JetBrains Mono, monospace">
+          LIVE CLIENT CMS
+        </text>
+        <text x="199" y="51" fill="#D4FF00" fontSize="7.2" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [GOOGLE OAUTH
+        </text>
+        <text x="199" y="61" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          + ZOD RBAC]
+        </text>
+
+        <line x1="256" y1="44" x2="276" y2="44" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="274,41 280,44 274,47" fill="#D4FF00" />
+
+        {/* Node 3: [VERCEL API / EXPRESS] */}
+        <rect x="280" y="20" width="106" height="48" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="333" y="37" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          HELMET + CSP
+        </text>
+        <text x="333" y="51" fill="#F4F4F0" fontSize="7" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [VERCEL API
+        </text>
+        <text x="333" y="61" fill="#D4FF00" fontSize="7" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          / EXPRESS]
+        </text>
+
+        {/* Elbow to Bottom Row */}
+        <path
+          d="M 333 68 L 333 92"
+          fill="none"
+          stroke="#D4FF00"
+          strokeWidth="1"
+          className="svg-flow-dash"
+        />
+        <polygon points="330,90 333,96 336,90" fill="#D4FF00" />
+
+        {/* Node 4: [MONGODB ATLAS] */}
+        <rect x="216" y="96" width="170" height="46" fill="#141418" stroke="#27272E" strokeWidth="1" />
+        <text x="301" y="113" fill="#8E8E98" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          TEXT + COMPOUND INDEXES
+        </text>
+        <text x="301" y="129" fill="#F4F4F0" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          [MONGODB ATLAS]
+        </text>
+
+        {/* Flow left to Cloudinary */}
+        <line x1="216" y1="119" x2="180" y2="119" stroke="#D4FF00" strokeWidth="1" className="svg-flow-dash" />
+        <polygon points="182,116 176,119 182,122" fill="#D4FF00" />
+
+        {/* Node 5: CLOUDINARY CDN */}
+        <rect x="14" y="96" width="162" height="46" fill="#141418" stroke="#D4FF00" strokeWidth="1" />
+        <text x="95" y="113" fill="#D4FF00" fontSize="6.5" textAnchor="middle" fontFamily="JetBrains Mono, monospace">
+          MAGIC-BYTE + CLEANUP
+        </text>
+        <text x="95" y="129" fill="#D4FF00" fontSize="8" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontWeight="700">
+          CLOUDINARY CDN
+        </text>
+      </svg>
+    );
+  }
+
   if (type === 'incident-pulse') {
     return (
       <svg
